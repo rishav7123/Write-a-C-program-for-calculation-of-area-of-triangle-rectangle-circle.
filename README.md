@@ -1,0 +1,1 @@
+# Write-a-C-program-for-calculation-of-area-of-triangle-rectangle-circle.
